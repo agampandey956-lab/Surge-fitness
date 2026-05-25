@@ -1,0 +1,27 @@
+{
+  "name": "Surge Fitness - Rajendra Nagar",
+  "short_name": "Surge Fitness",
+  "description": "Rajendra Nagar's premier gym. 2 floors, 50+ machines, expert trainers. Unleash your inner beast.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0A0A0F",
+  "theme_color": "#FF6B00",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["fitness", "health", "sports"],
+  "lang": "en"
+}

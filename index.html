@@ -1,97 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#0A0A0F">
+  <meta name="description" content="Surge Fitness - Rajendra Nagar's premier gym. 2 floors, 50+ machines, expert trainers. Unleash your inner beast.">
+  <meta property="og:title" content="Surge Fitness - Unleash Your Inner Beast">
+  <meta property="og:description" content="Premium gym in Rajendra Nagar with world-class equipment and expert trainers.">
+  <meta property="og:image" content="logo.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/jpg" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="logo.jpg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="styles.css">
   <title>Surge Fitness | Rajendra Nagar</title>
-  <link rel="icon" type="image/jpg" href="logo.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- ====== PRELOADER ====== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-ring">
+      <div class="preloader-logo">
+        <img src="logo.jpg" alt="Surge Fitness">
+      </div>
+      <div class="preloader-spinner"></div>
+    </div>
+    <p class="preloader-text">PREPARE TO SURGE</p>
+  </div>
+
+  <!-- ====== CURSOR (Desktop only) ====== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
   <!-- ====== NAVBAR ====== -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
     <div class="nav-container">
-      <a href="#" class="nav-logo">
-        <img src="logo.jpg" alt="Surge Fitness Logo" class="logo-img" />
-        <div class="logo-text-group">
-          <span class="logo-text">SURGE</span>
-          <span class="logo-sub">FITNESS</span>
+      <a href="#hero" class="nav-logo" aria-label="Surge Fitness Home">
+        <img src="logo.jpg" alt="Surge Fitness Logo" class="nav-logo-img">
+        <div class="nav-logo-text">
+          <span class="nav-logo-main">SURGE</span>
+          <span class="nav-logo-sub">FITNESS</span>
         </div>
       </a>
-      <div class="nav-toggle" id="navToggle">
+      <div class="nav-toggle" id="navToggle" aria-label="Toggle menu" role="button" tabindex="0">
         <span></span><span></span><span></span>
       </div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#facilities">Facilities</a></li>
-        <li><a href="#classes">Classes</a></li>
-        <li><a href="#contact">Contact</a></li>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#facilities" class="nav-link">Facilities</a></li>
+        <li><a href="#classes" class="nav-link">Classes</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta-btn">Join Now</a></li>
       </ul>
-      <a href="#contact" class="nav-cta">Join Now</a>
     </div>
   </nav>
 
   <!-- ====== HERO ====== -->
   <section class="hero" id="hero">
     <div class="hero-bg">
-      <div class="gradient-orb orb-1"></div>
-      <div class="gradient-orb orb-2"></div>
-      <div class="gradient-orb orb-3"></div>
-      <div class="grid-overlay"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-particles" id="heroParticles">
+        <div class="particle" style="--x:10%;--y:20%;--s:6px;--d:0s"></div>
+        <div class="particle" style="--x:80%;--y:15%;--s:4px;--d:0.5s"></div>
+        <div class="particle" style="--x:30%;--y:70%;--s:8px;--d:1s"></div>
+        <div class="particle" style="--x:70%;--y:60%;--s:5px;--d:1.5s"></div>
+        <div class="particle" style="--x:50%;--y:30%;--s:3px;--d:2s"></div>
+        <div class="particle" style="--x:90%;--y:80%;--s:7px;--d:0.8s"></div>
+        <div class="particle" style="--x:15%;--y:85%;--s:4px;--d:2.5s"></div>
+        <div class="particle" style="--x:65%;--y:10%;--s:6px;--d:1.2s"></div>
+        <div class="particle" style="--x:45%;--y:90%;--s:5px;--d:0.3s"></div>
+      </div>
     </div>
     <div class="hero-content">
       <div class="hero-badge" data-reveal>
-        <span><i class="fas fa-map-pin"></i> Rajendra Nagar, Sahibabad</span>
+        <i class="fas fa-dumbbell"></i> Rajendra Nagar's Premier Gym
       </div>
       <h1 class="hero-title" data-reveal>
-        <span class="title-line">UNLEASH YOUR</span>
-        <span class="title-line accent">INNER BEAST</span>
+        <span class="hero-title-line">UNLEASH YOUR</span>
+        <span class="hero-title-line accent">INNER BEAST</span>
       </h1>
-      <p class="hero-desc" data-reveal>
-        Premium fitness destination with world-class international equipment across two floors. 
-        Strength. Cardio. Cycling. Pilates. <strong>Transform today.</strong>
+      <p class="hero-subtitle" data-reveal>
+        Transform your body, sharpen your mind, and become the strongest version of yourself at Surge Fitness
       </p>
       <div class="hero-actions" data-reveal>
-        <a href="#contact" class="btn btn-primary">
+        <a href="#pricing" class="btn btn-primary">
           <span>Start Your Journey</span>
           <i class="fas fa-arrow-right"></i>
         </a>
-        <a href="#facilities" class="btn btn-outline">
-          <i class="fas fa-play"></i>
-          <span>Explore</span>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-phone-alt"></i>
+          <span>Free Trial</span>
         </a>
       </div>
-      <div class="hero-stats" data-reveal>
-        <div class="stat-item">
-          <span class="stat-number" data-count="2">0</span>
-          <span class="stat-label">Floors</span>
+      <div class="hero-stats-preview" data-reveal>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">2</span>
+          <span class="hero-stat-label">Floors</span>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="50">0</span>
-          <span class="stat-label">Machines</span>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">50+</span>
+          <span class="hero-stat-label">Machines</span>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="4">0</span>
-          <span class="stat-label">Zones</span>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">4</span>
+          <span class="hero-stat-label">Zones</span>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="100">0</span>
-          <span class="stat-label">% Intensity</span>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">100%</span>
+          <span class="hero-stat-label">Intensity</span>
         </div>
       </div>
     </div>
-    <div class="scroll-indicator">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
+    <div class="hero-scroll-indicator" data-reveal>
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </div>
+  </section>
+
+  <!-- ====== STATS BANNER ====== -->
+  <section class="stats-banner" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-reveal>
+          <div class="stat-icon"><i class="fas fa-dumbbell"></i></div>
+          <div class="stat-number"><span class="counter" data-target="500">0</span><span class="stat-plus">+</span></div>
+          <p class="stat-label">Equipment</p>
+        </div>
+        <div class="stat-card" data-reveal>
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number"><span class="counter" data-target="2000">0</span><span class="stat-plus">+</span></div>
+          <p class="stat-label">Happy Members</p>
+        </div>
+        <div class="stat-card" data-reveal>
+          <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+          <div class="stat-number"><span class="counter" data-target="5">0</span><span class="stat-plus">+</span></div>
+          <p class="stat-label">Years of Excellence</p>
+        </div>
+        <div class="stat-card" data-reveal>
+          <div class="stat-icon"><i class="fas fa-user-tie"></i></div>
+          <div class="stat-number"><span class="counter" data-target="15">0</span><span class="stat-plus">+</span></div>
+          <p class="stat-label">Expert Trainers</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -100,32 +163,37 @@
     <div class="container">
       <div class="section-header" data-reveal>
         <span class="section-tag">About Us</span>
-        <h2 class="section-title">Where <span class="accent">Passion</span> Meets Performance</h2>
-        <p class="section-desc">
-          Surge Fitness isn't just a gym — it's a movement. Located in the heart of Rajendra Nagar, 
-          we bring world-class fitness infrastructure to your doorstep.
-        </p>
+        <h2 class="section-title">Why Choose <span class="gradient-text">Surge Fitness?</span></h2>
+        <p class="section-desc">Located in the heart of Rajendra Nagar, we provide everything you need to achieve your fitness goals</p>
       </div>
       <div class="about-grid">
-        <div class="about-card" data-reveal>
-          <div class="about-card-icon"><i class="fas fa-dumbbell"></i></div>
-          <h3>World-Class Equipment</h3>
-          <p>International standard machines imported from top global brands for the ultimate workout experience.</p>
+        <div class="about-card" data-reveal data-tilt>
+          <div class="about-card-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3 class="about-card-title">World-Class Equipment</h3>
+          <p class="about-card-desc">Premium machines from top global brands, regularly maintained and upgraded for the best workout experience.</p>
         </div>
-        <div class="about-card" data-reveal>
-          <div class="about-card-icon"><i class="fas fa-building"></i></div>
-          <h3>Two Floors of Fitness</h3>
-          <p>Dedicated spaces across 2 floors — strength training on one, cardio & studio classes on the other.</p>
+        <div class="about-card" data-reveal data-tilt>
+          <div class="about-card-icon">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <h3 class="about-card-title">Two Spacious Floors</h3>
+          <p class="about-card-desc">Spread across 2 floors with dedicated zones for cardio, strength, functional training, and stretching.</p>
         </div>
-        <div class="about-card" data-reveal>
-          <div class="about-card-icon"><i class="fas fa-users"></i></div>
-          <h3>Expert Trainers</h3>
-          <p>Certified professional trainers who design personalized programs to match your unique fitness goals.</p>
+        <div class="about-card" data-reveal data-tilt>
+          <div class="about-card-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="about-card-title">Expert Trainers</h3>
+          <p class="about-card-desc">Certified professional trainers who design personalized programs tailored to your body and goals.</p>
         </div>
-        <div class="about-card" data-reveal>
-          <div class="about-card-icon"><i class="fas fa-heart"></i></div>
-          <h3>Holistic Approach</h3>
-          <p>Strength, cardio, cycling, Pilates — a comprehensive ecosystem for complete mind-body transformation.</p>
+        <div class="about-card" data-reveal data-tilt>
+          <div class="about-card-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="about-card-title">Holistic Approach</h3>
+          <p class="about-card-desc">We focus on complete wellness — nutrition guidance, recovery protocols, and mental conditioning.</p>
         </div>
       </div>
     </div>
@@ -133,74 +201,59 @@
 
   <!-- ====== FACILITIES ====== -->
   <section class="section facilities" id="facilities">
-    <div class="bg-accent-glow"></div>
     <div class="container">
       <div class="section-header" data-reveal>
-        <span class="section-tag">Facilities</span>
-        <h2 class="section-title">Premium <span class="accent">Infrastructure</span></h2>
-        <p class="section-desc">
-          Every inch of Surge Fitness is designed to push your limits in the most premium environment.
-        </p>
+        <span class="section-tag">Our Facilities</span>
+        <h2 class="section-title">Everything You <span class="gradient-text">Need</span></h2>
+        <p class="section-desc">State-of-the-art facilities designed to give you the ultimate training experience</p>
       </div>
       <div class="facilities-grid">
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FF6B00, #FF4500)"></div>
+          <div class="facility-content">
             <i class="fas fa-dumbbell"></i>
-          </div>
-          <div class="facility-info">
             <h3>Strength Zone</h3>
-            <p>Free weights, racks, and resistance machines for raw power training.</p>
-            <span class="facility-tag">Floor 1</span>
+            <p>Free weights, squat racks, bench press, and cable machines for serious strength training.</p>
           </div>
         </div>
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
-            <i class="fas fa-heartbeat"></i>
-          </div>
-          <div class="facility-info">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FF4500, #FFD700)"></div>
+          <div class="facility-content">
+            <i class="fas fa-running"></i>
             <h3>Cardio Arena</h3>
-            <p>Treadmills, bikes, ellipticals — the latest cardio machines with personal screens.</p>
-            <span class="facility-tag">Floor 1</span>
+            <p>Treadmills, ellipticals, rowing machines, and bikes with individual entertainment screens.</p>
           </div>
         </div>
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FFD700, #FF6B00)"></div>
+          <div class="facility-content">
             <i class="fas fa-bicycle"></i>
-          </div>
-          <div class="facility-info">
             <h3>Cycle Studio</h3>
-            <p>High-energy indoor cycling sessions with immersive lighting and sound.</p>
-            <span class="facility-tag">Floor 2</span>
+            <p>Immersive indoor cycling experience with rhythm-based lighting and motivating instructors.</p>
           </div>
         </div>
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FF6B00, #FF4500)"></div>
+          <div class="facility-content">
             <i class="fas fa-spa"></i>
-          </div>
-          <div class="facility-info">
-            <h3>Pilates Studio</h3>
-            <p>Reformer and mat Pilates in a serene, dedicated studio environment.</p>
-            <span class="facility-tag">Floor 2</span>
+            <h3>Pilates & Yoga</h3>
+            <p>Dedicated studio with reformers, mats, and calming ambiance for mind-body wellness.</p>
           </div>
         </div>
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
-            <i class="fas fa-hand-holding-water"></i>
-          </div>
-          <div class="facility-info">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FF4500, #FFD700)"></div>
+          <div class="facility-content">
+            <i class="fas fa-tint"></i>
             <h3>Hydration Station</h3>
-            <p>Premium water dispensers and supplement bar to keep you fueled.</p>
-            <span class="facility-tag">Both Floors</span>
+            <p>Filtered water dispensers and premium recovery drinks available throughout the gym.</p>
           </div>
         </div>
         <div class="facility-card" data-reveal>
-          <div class="facility-image">
+          <div class="facility-bg" style="background: linear-gradient(135deg, #FFD700, #FF6B00)"></div>
+          <div class="facility-content">
             <i class="fas fa-shower"></i>
-          </div>
-          <div class="facility-info">
             <h3>Premium Lockers</h3>
-            <p>Spacious changing rooms, showers, and secure lockers for your belongings.</p>
-            <span class="facility-tag">Both Floors</span>
+            <p>Secure lockers, premium showers, and changing rooms with all amenities provided.</p>
           </div>
         </div>
       </div>
@@ -211,86 +264,245 @@
   <section class="section classes" id="classes">
     <div class="container">
       <div class="section-header" data-reveal>
-        <span class="section-tag">Classes</span>
-        <h2 class="section-title">Train With <span class="accent">Purpose</span></h2>
-        <p class="section-desc">
-          From high-energy cycling to restorative Pilates — find the class that ignites your fire.
-        </p>
+        <span class="section-tag">Group Classes</span>
+        <h2 class="section-title">Train Together, <span class="gradient-text">Grow Together</span></h2>
+        <p class="section-desc">High-energy group sessions led by expert instructors to push your limits</p>
       </div>
       <div class="classes-grid">
-        <div class="class-card" data-reveal style="--card-delay: 0">
-          <div class="class-card-bg" style="background: linear-gradient(135deg, #ff6b35, #f7931e)"></div>
-          <div class="class-card-content">
-            <div class="class-icon"><i class="fas fa-bolt"></i></div>
-            <h3>HIIT MAX</h3>
-            <p>High-intensity interval training to torch calories and build explosive strength.</p>
+        <div class="class-card" data-reveal>
+          <div class="class-card-badge">Popular</div>
+          <div class="class-card-img" style="background: linear-gradient(135deg, #1a0000, #FF6B00)">
+            <i class="fas fa-fire"></i>
+          </div>
+          <div class="class-card-body">
+            <h3>HIIT Max</h3>
             <div class="class-meta">
               <span><i class="far fa-clock"></i> 45 min</span>
-              <span><i class="fas fa-fire"></i> Extreme</span>
+              <span><i class="fas fa-signal"></i> All Levels</span>
             </div>
+            <p>High-intensity interval training to torch calories and boost metabolism.</p>
+            <a href="#contact" class="btn btn-small">Book Now</a>
           </div>
         </div>
-        <div class="class-card" data-reveal style="--card-delay: 100">
-          <div class="class-card-bg" style="background: linear-gradient(135deg, #00c6fb, #005bea)"></div>
-          <div class="class-card-content">
-            <div class="class-icon"><i class="fas fa-bicycle"></i></div>
+        <div class="class-card" data-reveal>
+          <div class="class-card-img" style="background: linear-gradient(135deg, #1a0000, #FF4500)">
+            <i class="fas fa-bicycle"></i>
+          </div>
+          <div class="class-card-body">
             <h3>Cycle Surge</h3>
-            <p>Indoor cycling with rhythm-based intervals, LED lighting, and pumping music.</p>
             <div class="class-meta">
               <span><i class="far fa-clock"></i> 45 min</span>
-              <span><i class="fas fa-chart-line"></i> All Levels</span>
+              <span><i class="fas fa-signal"></i> All Levels</span>
             </div>
+            <p>Rhythm-based indoor cycling with high-energy music and motivational coaching.</p>
+            <a href="#contact" class="btn btn-small">Book Now</a>
           </div>
         </div>
-        <div class="class-card" data-reveal style="--card-delay: 200">
-          <div class="class-card-bg" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb)"></div>
-          <div class="class-card-content">
-            <div class="class-icon"><i class="fas fa-spa"></i></div>
+        <div class="class-card" data-reveal>
+          <div class="class-card-badge">New</div>
+          <div class="class-card-img" style="background: linear-gradient(135deg, #1a0000, #FFD700)">
+            <i class="fas fa-om"></i>
+          </div>
+          <div class="class-card-body">
             <h3>Pilates Flow</h3>
-            <p>Mat and reformer Pilates to build core strength, flexibility, and mind-body connection.</p>
             <div class="class-meta">
               <span><i class="far fa-clock"></i> 50 min</span>
-              <span><i class="fas fa-leaf"></i> Beginner+</span>
+              <span><i class="fas fa-signal"></i> Beginner+</span>
             </div>
+            <p>Core-strengthening Pilates session improving flexibility, posture, and control.</p>
+            <a href="#contact" class="btn btn-small">Book Now</a>
           </div>
         </div>
-        <div class="class-card" data-reveal style="--card-delay: 300">
-          <div class="class-card-bg" style="background: linear-gradient(135deg, #f093fb, #f5576c)"></div>
-          <div class="class-card-content">
-            <div class="class-icon"><i class="fas fa-music"></i></div>
+        <div class="class-card" data-reveal>
+          <div class="class-card-img" style="background: linear-gradient(135deg, #1a0000, #FF6B00)">
+            <i class="fas fa-music"></i>
+          </div>
+          <div class="class-card-body">
             <h3>Zumba Fusion</h3>
-            <p>Dance-based cardio workout that feels like a party. Burn calories while having fun.</p>
             <div class="class-meta">
-              <span><i class="far fa-clock"></i> 60 min</span>
-              <span><i class="fas fa-smile"></i> Fun</span>
+              <span><i class="far fa-clock"></i> 55 min</span>
+              <span><i class="fas fa-signal"></i> All Levels</span>
             </div>
+            <p>Dance-based cardio workout mixing Latin, Bollywood, and international rhythms.</p>
+            <a href="#contact" class="btn btn-small">Book Now</a>
           </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="schedule-cta" data-reveal>
-        <p><i class="fas fa-calendar-alt"></i> Full class schedule available at the front desk</p>
+  <!-- ====== PRICING ====== -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Plan</span></h2>
+        <p class="section-desc">Flexible membership options designed to fit your lifestyle and goals</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-reveal>
+          <div class="pricing-header">
+            <h3>Basic</h3>
+            <div class="pricing-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">999</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Gym Access (Non-Peak)</li>
+            <li><i class="fas fa-check"></i> Cardio & Strength Zone</li>
+            <li><i class="fas fa-check"></i> Locker Room Access</li>
+            <li><i class="fas fa-times"></i> Group Classes</li>
+            <li><i class="fas fa-times"></i> Personal Training</li>
+            <li><i class="fas fa-times"></i> Nutrition Guidance</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary pricing-btn">Get Started</a>
+        </div>
+        <div class="pricing-card featured" data-reveal>
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Pro</h3>
+            <div class="pricing-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">1999</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Full Gym Access (Anytime)</li>
+            <li><i class="fas fa-check"></i> All Zones & Equipment</li>
+            <li><i class="fas fa-check"></i> Unlimited Group Classes</li>
+            <li><i class="fas fa-check"></i> 2 PT Sessions / Month</li>
+            <li><i class="fas fa-check"></i> Nutrition Plan</li>
+            <li><i class="fas fa-times"></i> Premium Recovery</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary pricing-btn">Get Started</a>
+        </div>
+        <div class="pricing-card" data-reveal>
+          <div class="pricing-header">
+            <h3>Elite</h3>
+            <div class="pricing-price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">3499</span>
+              <span class="price-period">/month</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Pro</li>
+            <li><i class="fas fa-check"></i> Unlimited Personal Training</li>
+            <li><i class="fas fa-check"></i> Custom Nutrition & Meal Plans</li>
+            <li><i class="fas fa-check"></i> Recovery & Mobility Sessions</li>
+            <li><i class="fas fa-check"></i> Priority Class Booking</li>
+            <li><i class="fas fa-check"></i> Guest Pass (2/month)</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary pricing-btn">Go Elite</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Members Say</span></h2>
+        <p class="section-desc">Real stories from real people who transformed their lives at Surge Fitness</p>
+      </div>
+      <div class="testimonials-carousel" id="testimonialCarousel">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Best gym in Rajendra Nagar! The trainers are incredibly knowledgeable and the equipment is top-notch. I've lost 15kg in 3 months!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #FF6B00, #FF4500)">AK</div>
+              <div>
+                <h4>Aman Kumar</h4>
+                <span>Member since 2024</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"The cycling studio is amazing! The energy during classes is unmatched. Highly recommend Surge Fitness to anyone serious about fitness."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #FF4500, #FFD700)">PS</div>
+              <div>
+                <h4>Priya Sharma</h4>
+                <span>Member since 2023</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Two floors means there's always space to train. The trainers actually care about your form and progress. Feels like a family here!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #FFD700, #FF6B00)">RJ</div>
+              <div>
+                <h4>Rahul Jain</h4>
+                <span>Member since 2024</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"The HIIT classes completely changed my fitness level. The instructors push you to your limits while ensuring proper form. Absolutely love it!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #FF6B00, #FF4500)">NV</div>
+              <div>
+                <h4>Neha Verma</h4>
+                <span>Member since 2023</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Surge Fitness gave me the discipline I needed. The nutrition guidance and personal training sessions helped me achieve my dream physique!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background: linear-gradient(135deg, #FF4500, #FFD700)">VS</div>
+              <div>
+                <h4>Vikram Singh</h4>
+                <span>Member since 2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn prev" id="testPrev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonial-dots" id="testDots"></div>
+          <button class="testimonial-btn next" id="testNext" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ====== CTA BANNER ====== -->
   <section class="cta-banner">
-    <div class="cta-bg">
-      <div class="cta-gradient"></div>
-    </div>
-    <div class="container cta-content" data-reveal>
-      <h2 class="cta-title">Ready to <span class="accent">Surge</span> Forward?</h2>
-      <p class="cta-desc">Your transformation begins the moment you walk through our doors. Join Surge Fitness today.</p>
-      <div class="cta-actions">
-        <a href="#" class="btn btn-primary btn-large">
-          <span>Book a Free Trial</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="tel:+919266713400" class="btn btn-outline btn-large">
-          <i class="fas fa-phone"></i>
-          <span>Call Now</span>
-        </a>
+    <div class="container">
+      <div class="cta-content" data-reveal>
+        <h2 class="cta-title">Ready to <span class="gradient-text">Surge Forward?</span></h2>
+        <p class="cta-desc">Join Surge Fitness today and transform your life. Your first session is on us!</p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary btn-large">
+            <i class="fas fa-calendar-check"></i>
+            <span>Claim Free Trial</span>
+          </a>
+          <a href="tel:+919266713400" class="btn btn-outline btn-large">
+            <i class="fas fa-phone-alt"></i>
+            <span>Call Now</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -299,94 +511,108 @@
   <section class="section contact" id="contact">
     <div class="container">
       <div class="section-header" data-reveal>
-        <span class="section-tag">Contact</span>
-        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
-        <p class="section-desc">Have questions? Ready to join? Reach out to us anytime.</p>
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Find Us <span class="gradient-text">Here</span></h2>
+        <p class="section-desc">Ready to start your fitness journey? Visit us or drop a message</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info" data-reveal>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-info-card">
+            <i class="fas fa-map-marker-alt"></i>
             <div>
-              <h4>Visit Us</h4>
-              <p>3/54, Major Mohit Sharma Marg,<br />Sector 5, Rajendra Nagar,<br />Sahibabad, Ghaziabad</p>
+              <h4>Address</h4>
+              <p>3/54, Major Mohit Sharma Marg, Sector 5, Rajendra Nagar, Sahibabad, Ghaziabad</p>
             </div>
           </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="contact-info-card">
+            <i class="fas fa-phone-alt"></i>
             <div>
-              <h4>Call Us</h4>
-              <a href="tel:+919266713400" class="contact-link">+91 92667 13400</a>
+              <h4>Phone</h4>
+              <a href="tel:+919266713400">+91 9266713400</a>
             </div>
           </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div class="contact-info-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:info@surgefitness.in">info@surgefitness.in</a>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <i class="fas fa-clock"></i>
             <div>
               <h4>Hours</h4>
-              <p>Mon - Sat: 6:00 AM - 10:00 PM<br />Sun: 8:00 AM - 8:00 PM</p>
+              <p>Mon - Sat: 5:00 AM - 11:00 PM<br>Sunday: 6:00 AM - 10:00 PM</p>
             </div>
           </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-share-alt"></i></div>
-            <div>
-              <h4>Follow Us</h4>
-              <div class="social-links">
-                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-              </div>
-            </div>
+          <div class="contact-social">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
           </div>
         </div>
-        <form class="contact-form" data-reveal id="contactForm">
-          <div class="form-row">
+        <div class="contact-form-wrapper" data-reveal>
+          <form class="contact-form" id="contactForm" novalidate>
             <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" placeholder="Enter your name" required />
+              <input type="text" id="name" name="name" placeholder="Your Name" required>
+              <span class="form-error"></span>
             </div>
             <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" placeholder="Enter your email" required />
+              <input type="email" id="email" name="email" placeholder="Your Email" required>
+              <span class="form-error"></span>
             </div>
-          </div>
-          <div class="form-group">
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" placeholder="Enter your phone number" />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" rows="4" placeholder="Tell us about your fitness goals..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <select id="interest" name="interest">
+                <option value="">I'm interested in...</option>
+                <option value="membership">Membership</option>
+                <option value="trial">Free Trial</option>
+                <option value="classes">Group Classes</option>
+                <option value="pt">Personal Training</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
-      <div class="map-container" data-reveal>
-        <div class="map-wrapper">
-          <iframe
-            src="https://maps.google.com/maps?q=3%2F54%2C%20Major%20Mohit%20Sharma%20Marg%2C%20Sector%205%2C%20Rajendra%20Nagar%2C%20Sahibabad%2C%20Ghaziabad&output=embed"
-            width="100%"
-            height="100%"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Surge Fitness Location">
-          </iframe>
-        </div>
-        <div class="map-overlay-link">
-          <a href="https://maps.google.com/maps?q=3%2F54%2C%20Major%20Mohit%20Sharma%20Marg%2C%20Sector%205%2C%20Rajendra%20Nagar%2C%20Sahibabad%2C%20Ghaziabad" target="_blank" class="btn btn-outline">
-            <i class="fas fa-external-link-alt"></i>
-            <span>Open in Google Maps</span>
+  <!-- ====== MAP ====== -->
+  <section class="map-section" id="map">
+    <div class="map-container" id="mapContainer">
+      <div class="map-fallback" id="mapFallback">
+        <div class="map-fallback-content">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>Visit Us Today</h3>
+          <p>3/54, Major Mohit Sharma Marg, Sector 5<br>Rajendra Nagar, Sahibabad, Ghaziabad</p>
+          <a href="https://maps.google.com/?q=3/54+Major+Mohit+Sharma+Marg+Rajendra+Nagar+Sahibabad+Ghaziabad" target="_blank" rel="noopener" class="map-btn">
+            <i class="fas fa-directions"></i> Open in Google Maps
           </a>
         </div>
       </div>
+      <iframe
+        id="mapIframe"
+        src="https://maps.google.com/maps?q=3%2F54%2C%20Major%20Mohit%20Sharma%20Marg%2C%20Sector%205%2C%20Rajendra%20Nagar%2C%20Sahibabad%2C%20Ghaziabad&output=embed"
+        title="Surge Fitness Location"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        onload="this.parentElement.classList.add('iframe-loaded')"
+        onerror="this.parentElement.classList.remove('iframe-loaded')">
+      </iframe>
     </div>
   </section>
 
@@ -394,50 +620,62 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="nav-logo">
-            <img src="logo.jpg" alt="Surge Fitness Logo" class="logo-img" />
-            <div class="logo-text-group">
-              <span class="logo-text">SURGE</span>
-              <span class="logo-sub">FITNESS</span>
+        <div class="footer-brand" data-reveal>
+          <a href="#hero" class="footer-logo">
+            <img src="logo.jpg" alt="Surge Fitness">
+            <div>
+              <span class="footer-logo-main">SURGE</span>
+              <span class="footer-logo-sub">FITNESS</span>
             </div>
+          </a>
+          <p class="footer-desc">Rajendra Nagar's premier fitness destination. We don't just build bodies — we build character, discipline, and confidence.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
           </div>
-          <p>Rajendra Nagar's premium fitness destination. Transform your body, sharpen your mind, unleash your potential.</p>
         </div>
-        <div class="footer-links">
+        <div class="footer-links" data-reveal>
           <h4>Quick Links</h4>
           <ul>
             <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
+            <li><a href="#about">About Us</a></li>
             <li><a href="#facilities">Facilities</a></li>
             <li><a href="#classes">Classes</a></li>
+            <li><a href="#pricing">Pricing</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
-        <div class="footer-links">
+        <div class="footer-links" data-reveal>
           <h4>Classes</h4>
           <ul>
             <li><a href="#classes">HIIT Max</a></li>
             <li><a href="#classes">Cycle Surge</a></li>
             <li><a href="#classes">Pilates Flow</a></li>
             <li><a href="#classes">Zumba Fusion</a></li>
+            <li><a href="#classes">Strength Training</a></li>
+            <li><a href="#classes">Yoga</a></li>
           </ul>
         </div>
-        <div class="footer-links">
-          <h4>Contact</h4>
+        <div class="footer-contact" data-reveal>
+          <h4>Contact Info</h4>
           <ul>
-            <li><a href="tel:+919266713400">+91 92667 13400</a></li>
-            <li><a href="mailto:info@surgefitness.in">info@surgefitness.in</a></li>
-            <li>Rajendra Nagar, Sahibabad</li>
+            <li><i class="fas fa-map-marker-alt"></i> 3/54, Rajendra Nagar, Ghaziabad</li>
+            <li><i class="fas fa-phone-alt"></i> +91 9266713400</li>
+            <li><i class="fas fa-envelope"></i> info@surgefitness.in</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Surge Fitness. All rights reserved.</p>
-        <p>Built with <i class="fas fa-heart" style="color: var(--accent);"></i> for the fitness community</p>
+        <p>&copy; 2025 Surge Fitness. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color: #FF6B00;"></i> for the Rajendra Nagar community</p>
       </div>
     </div>
   </footer>
+
+  <!-- ====== TOAST ====== -->
+  <div class="toast-container" id="toastContainer"></div>
 
   <script src="script.js"></script>
 </body>
